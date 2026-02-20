@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Buggy Cam Project</title>
+  <link rel="stylesheet" href="Libraries/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="Css/style.css" />
+  <style>
+    header {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(90deg, #000000, #000000);
+      color: white;
+    }
+     header h1 {
+      font-size: 48px;
+      font-weight: bold;
+      margin: 0;
+      color: white;
+    }
+    header p {
+      font-size: 28px;
+      font-weight: bold;
+      margin-top: 5px;
+      letter-spacing: 2px;
+      color: white;
+    }
+    .project-section {
+      padding: 2rem 0;
+    }
+    .highlight-box {
+      background: var(--container-color);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 15px #4d1ea31a;
+      margin-top: 1rem;
+      margin-bottom: 2rem;
+    }
+    .highlight-box h3 {
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: var(--title-color);
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+    .gallery-item {
+      text-align: center;
+      max-width: 280px;
+      background: var(--container-color);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .gallery-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    .gallery-item img, .gallery-item video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .gallery-caption {
+      padding: 0.8rem;
+      font-weight: bold;
+      color: var(--title-color);
+    }
+    .resource-section {
+      text-align: center;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Buggy Cam</h1>
+    <p>Mobile Controlled Buggy with Camera Streaming</p>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main">
+
+    <!-- Intro -->
+    <section class="project-section section container">
+      <div class="highlight-box">
+        <p>
+          This <strong>Buggy Cam project</strong> integrates an STM32F407 microcontroller with ESP32-CAM and ESP8266 modules to create a remotely controlled buggy. The system allows users to control movements via a mobile app and view real-time video streaming, combining <strong>control, connectivity, and live surveillance</strong> in one platform.
+        </p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Objective</h3>
+        <p>
+          To provide real-time movement control (forward, reverse, left, right) of the buggy and enable video streaming using ESP32-CAM, accessible via a mobile app with a web interface.
+        </p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Key Functions</h3>
+        <ul>
+          <li><strong>STM32F407:</strong> Controls buggy motors based on commands from ESP8266.</li>
+          <li><strong>ESP8266:</strong> Manages Wi-Fi, processes app commands, controls servos, and streams camera feed.</li>
+          <li><strong>ESP32-CAM:</strong> Provides live video streaming to the app.</li>
+        </ul>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Components Used</h3>
+        <ul>
+          <li>STM32F407 Microcontroller</li>
+          <li>ESP8266 & ESP32-CAM</li>
+          <li>Four-Wheeled Buggy</li>
+          <li>Servo Motors (2-axis camera rotation)</li>
+          <li>RGB LEDs</li>
+          <li>9V Power Supply</li>
+          <li>Connecting Wires</li>
+        </ul>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Mobile App Interface</h3>
+        <p>
+          The app allows users to control movement and camera rotation, while viewing the live camera feed. Commands are sent over Wi-Fi as HTTP requests to ESP8266.
+        </p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Working</h3>
+        <p>
+          Commands from the Android app are received by ESP8266, which controls STM32 for buggy movement and servos for camera angles. The ESP32-CAM streams video, allowing real-time surveillance and control.
+        </p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Future Enhancements</h3>
+        <ul>
+          <li>Autonomous navigation</li>
+          <li>Advanced camera control with more DOF</li>
+          <li>Obstacle detection and avoidance</li>
+        </ul>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Conclusion</h3>
+        <p>
+          The Buggy Cam successfully combines hardware and software to create a mobile-controlled buggy with live video streaming. It demonstrates the integration of STM32, ESP8266, and ESP32-CAM with Android applications, opening doors for advanced robotic surveillance systems.
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="Assets/buggy1.jpg" alt="Buggy Front View">
+          <div class="gallery-caption">Buggy Front View</div>
+        </div>
+        <div class="gallery-item">
+          <img src="Assets/buggy2.jpg" alt="Buggy with Camera">
+          <div class="gallery-caption">Buggy with Camera</div>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Resources -->
+    <section class="resource-section section container">
+      
+      <a href="buggycam.pdf" target="_blank" class="button button-flex">
+       📄 PDF Report
+      </a>
+    </section>
+
+    
+<!-- Back Button -->
+<div style="position: fixed; top: 20px; left: 20px; z-index: 1000;">
+  <a href="index.html" 
+     style="display: inline-block; background: rgb(0, 0, 0); color: white; 
+            padding: 10px 20px; text-decoration: none; 
+            border-radius: 4px; font-weight: bold; font-size: 25px;
+            box-shadow: 0px 4px 8px rgb(0, 0, 0); 
+            transition: background 0.3s, transform 0.2s;">
+    ←
+  </a>
+</div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-bg">
+      <div class="footer-container container grid">
+        <div>
+          <h1 class="footer-title">Muhammad Saeed</h1>
+          <span class="footer-subtitle">Electrical Engineer</span>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#services" class="footer-link">Services</a></li>
+          <li><a href="#portfolio" class="footer-link">Portfolio</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/muhammad-saeed-86620829b/" target="_blank" class="footer-social"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/muhammadsaeed522" target="_blank" class="footer-social"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.instagram.com/_seeedooo_/?utm_source=ig_web_button_share_sheet/" target="_blank" class="footer-social"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <p class="footer-copy">By Muhammad Saeed</p>
+    </div>
+  </footer>
+
+  <script src="Libraries/swiper-bundle.min.js"></script>
+  <script src="https://kit.fontawesome.com/9b634c15bd.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

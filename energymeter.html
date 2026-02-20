@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LoRa Energy Meter</title>
+  <link rel="stylesheet" href="Libraries/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="Css/style.css" />
+  <style>
+    /* Extra page-specific tweaks */
+    .project-section {
+      padding: 2rem 0;
+    }
+    
+    /* Header style */
+    header {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(90deg, #000000, #000000);
+      color: white;
+    }
+    header h1 {
+      font-size: 48px;
+      font-weight: bold;
+      margin: 0;
+       color: white;
+    }
+    header p {
+      font-size: 28px;
+      font-weight: bold;
+      margin-top: 5px;
+      letter-spacing: 2px;
+       color: white;
+    }
+
+    .highlight-box {
+      background: var(--container-color);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 15px #4d1ea31a;
+      margin-top: 1rem;
+      margin-bottom: 2rem;
+    }
+    .highlight-box h3 {
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: var(--title-color);
+    }
+    .highlight-box p {
+      font-weight: 500;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+    .gallery-item {
+      text-align: center;
+      max-width: 280px;
+      background: var(--container-color);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .gallery-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    .gallery-item img, .gallery-item video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .gallery-caption {
+      padding: 0.8rem;
+      font-weight: bold;
+      color: var(--title-color);
+    }
+    .resource-section {
+      text-align: center;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>LoRa Energy Meter</h1>
+    <p>Smart Energy Monitoring System</p>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main">
+
+    <!-- Project Intro -->
+    <section class="project-section section container">
+
+      <div class="highlight-box">
+        <p>
+          This <strong> LoRa-based smart energy meter</strong> monitors real-time electrical parameters like voltage, current, power, and energy. 
+          Using the <strong> PZEM-004T sensor</strong> and <strong> ESP32 microcontroller</strong> with TTGO LoRa32, it transmits data over long distances with low power consumption. 
+          Data can be viewed locally on an OLED display or remotely via a mobile app and cloud storage, 
+          making it a <strong> cost-effective and efficient</strong> solution for energy tracking.
+        </p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Key Features</h3>
+        <ul class="services-box-services grid">
+          <li class="services-box-list"><i class="fa-regular fa-circle-check services-list-icon"></i> <strong>Real-time</strong> monitoring of voltage, current, power, energy, and frequency</li>
+          <li class="services-box-list"><i class="fa-regular fa-circle-check services-list-icon"></i> <strong>Long-range</strong>, low-power LoRa wireless communication</li>
+          <li class="services-box-list"><i class="fa-regular fa-circle-check services-list-icon"></i> Local OLED display for <strong> instant viewing</strong></li>
+          <li class="services-box-list"><i class="fa-regular fa-circle-check services-list-icon"></i> Cloud integration via <strong> Firebase</strong> for remote access</li>
+          <li class="services-box-list"><i class="fa-regular fa-circle-check services-list-icon"></i> Compact, reliable, and <strong> energy-efficient</strong> design</li>
+        </ul>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Components Used</h3>
+        <ul class="services-box-services grid">
+          <li class="services-box-list"><i class="fa-regular fa-circle-check services-list-icon"></i> PZEM-004T Energy Meter Sensor</li>
+          <li class="services-box-list"><i class="fa-regular fa-circle-check services-list-icon"></i> ESP32 Microcontroller</li>
+          <li class="services-box-list"><i class="fa-regular fa-circle-check services-list-icon"></i> LoRa SX1278 / TTGO LoRa32 Modules</li>
+          <li class="services-box-list"><i class="fa-regular fa-circle-check services-list-icon"></i> OLED Display 0.96"</li>
+          <li class="services-box-list"><i class="fa-regular fa-circle-check services-list-icon"></i> 5V Power Supply</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="Assets/meter1.jpg" alt="LoRa Meter Transmitter Side">
+          <div class="gallery-caption">Transmitter Side</div>
+        </div>
+        <div class="gallery-item">
+          <img src="Assets/meter2.jpg" alt="LoRa Meter Receiver Side">
+          <div class="gallery-caption">Receiver Side</div>
+        </div>
+        <div class="gallery-item">
+          <img src="Assets/meter3.jpg" alt="Mobile App Display">
+          <div class="gallery-caption">Mobile App Display</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resources -->
+    <section class="resource-section section container">
+ 
+      <a href="LoRaenergymeter.pdf" target="_blank" class="button button-flex">
+        📄 PDF Report
+      </a>
+    </section>
+  
+
+
+<!-- Back Button -->
+<div style="position: fixed; top: 20px; left: 20px; z-index: 1000;">
+  <a href="index.html" 
+     style="display: inline-block; background: rgb(0, 0, 0); color: white; 
+            padding: 10px 20px; text-decoration: none; 
+            border-radius: 4px; font-weight: bold; font-size: 25px;
+            box-shadow: 0px 4px 8px rgb(0, 0, 0); 
+            transition: background 0.3s, transform 0.2s;">
+    ←
+  </a>
+</div>
+
+  </a>
+</div>
+
+
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-bg">
+      <div class="footer-container container grid">
+        <div>
+          <h1 class="footer-title">Muhammad Saeed</h1>
+          <span class="footer-subtitle">Electrical Engineer</span>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#services" class="footer-link">Services</a></li>
+          <li><a href="#portfolio" class="footer-link">Portfolio</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/muhammad-saeed-86620829b/" target="_blank" class="footer-social"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/muhammadsaeed522" target="_blank" class="footer-social"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.instagram.com/_seeedooo_/?utm_source=ig_web_button_share_sheet/" target="_blank" class="footer-social"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <p class="footer-copy">By Muhammad Saeed</p>
+    </div>
+  </footer>
+
+  <script src="Libraries/swiper-bundle.min.js"></script>
+  <script src="https://kit.fontawesome.com/9b634c15bd.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

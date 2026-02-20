@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Music Player App</title>
+  <link rel="stylesheet" href="Libraries/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="Css/style.css" />
+  <style>
+    /* Header styling (same as Buggy Cam) */
+    header {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(90deg, #000000, #000000); /* Black background */
+      color: white;
+    }
+    header h1 {
+      font-size: 48px;
+      font-weight: bold;
+      margin: 0;
+      color: white;
+    }
+    header p {
+      font-size: 28px;
+      font-weight: bold;
+      margin-top: 5px;
+      letter-spacing: 2px;
+      color: white;
+    }
+
+    /* Highlight sections */
+    .project-section {
+      padding: 2rem 0;
+    }
+    .highlight-box {
+      background: var(--container-color); /* uses same theme var */
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 15px #4d1ea31a;
+      margin-top: 1rem;
+      margin-bottom: 2rem;
+    }
+    .highlight-box h3 {
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: var(--title-color);
+    }
+
+    .gallery {
+  display: flex;
+  justify-content: center;   /* Centers items horizontally */
+  gap: 20px;                 /* Space between images */
+}
+
+.gallery-item {
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 200px;   /* Set same width for all images */
+  border-radius: 8px;
+}
+    /* Resources button */
+    .resource-section {
+      text-align: center;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Music Player</h1>
+    <p>Smart Mobile Application with Modern Features</p>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main">
+
+    <!-- Intro -->
+    <section class="project-section section container">
+      <div class="highlight-box">
+        <p>
+          This <strong>Mobile App project</strong> demonstrates how mobile applications can integrate 
+          different functionalities such as <strong>user interface, connectivity, and live data</strong>.
+        </p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Objective</h3>
+        <p>
+          To create a mobile app that provides real-time interaction, easy navigation, 
+          and a modern UI for end-users.
+        </p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Key Functions</h3>
+        <ul>
+          <li>User Authentication & Login</li>
+          <li>Real-time Data Display</li>
+          <li>Interactive UI & Navigation</li>
+          <li>Notifications & Alerts</li>
+        </ul>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Components Used</h3>
+        <ul>
+          <li>Frontend: Andriod Studio XML and Java</li>
+          <li>Backend: Firebase </li>
+          <li>APIs for live data</li>
+          <li>Responsive Design</li>
+        </ul>
+      </div>
+
+      <div class="highlight-box">
+        <h3>App Interface</h3>
+        <p>
+         No sign-ups, no barriers — just open the app and dive straight into your music. Play instantly, explore freely, and enjoy a seamless experience made just for you.
+        </p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Working</h3>
+        <p>
+          Users interact with the app through buttons and navigation menus. Data is 
+          fetched from APIs or backend servers and displayed in real-time.
+        </p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Future Enhancements</h3>
+        <ul>
+          <li>AI-based recommendations</li>
+          <li>Offline Mode</li>
+          <li>Multi-language support</li>
+        </ul>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Conclusion</h3>
+        <p>
+          This Mobile App demonstrates the potential of combining 
+          simple UI design with powerful backend services, making it 
+          useful and user-friendly.
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+<section class="section container">
+  <h2 class="section-title">Gallery</h2>
+  
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="Assets/music1.jpg" alt="App Login Screen">
+      <div class="gallery-caption">Login Screen</div>
+    </div>
+    <div class="gallery-item">
+      <img src="Assets/music2.jpg" alt="App Dashboard">
+      <div class="gallery-caption">Dashboard View</div>
+    </div>
+    <div class="gallery-item">
+      <img src="Assets/music3.jpg" alt="App Dashboard">
+      <div class="gallery-caption">Music Playing</div>
+    </div>
+  </div>
+</section>
+
+<style>
+
+</style>
+
+    <!-- Resources -->
+    <section class="resource-section section container">
+  <a href="https://github.com/muhammadsaeed522/Music-Player" target="_blank" class="button button-flex">
+     Download Project
+  </a>
+</section>
+
+<!-- Back Button -->
+<div style="position: fixed; top: 20px; left: 20px; z-index: 1000;">
+  <a href="index.html" 
+     style="display: inline-block; background: rgb(0, 0, 0); color: white; 
+            padding: 10px 20px; text-decoration: none; 
+            border-radius: 4px; font-weight: bold; font-size: 25px;
+            box-shadow: 0px 4px 8px rgb(0, 0, 0); 
+            transition: background 0.3s, transform 0.2s;">
+    ←
+  </a>
+</div>
+
+  
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-bg">
+      <div class="footer-container container grid">
+        <div>
+          <h1 class="footer-title">Muhammad Saeed</h1>
+          <span class="footer-subtitle">Electrical Engineer</span>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#services" class="footer-link">Services</a></li>
+          <li><a href="#portfolio" class="footer-link">Portfolio</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/muhammad-saeed-86620829b/" target="_blank" class="footer-social"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/muhammadsaeed522" target="_blank" class="footer-social"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.instagram.com/_seeedooo_/?utm_source=ig_web_button_share_sheet" target="_blank" class="footer-social"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <p class="footer-copy">By Muhammad Saeed</p>
+    </div>
+  </footer>
+
+  <script src="Libraries/swiper-bundle.min.js"></script>
+  <script src="https://kit.fontawesome.com/9b634c15bd.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
