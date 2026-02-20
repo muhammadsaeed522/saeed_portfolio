@@ -34,10 +34,10 @@ CSS 🚀
 
 JavaScript 🚀
 
-How To Use
+Live Demo
 
-Clone this repository
-https://muhammadsaeed522.github.io/portfolio/
+Check out the live demo of my portfolio
+https://muhammadsaeed522.github.io/saeed_portfolio/
 
 Then open index.html in your browser or run using the Live Server extension. Customize the content to build your personal engineering portfolio.
 
